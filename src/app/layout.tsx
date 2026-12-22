@@ -1,4 +1,5 @@
 import React from 'react'
+import './globals.css'
 
 export const metadata = {
   title: 'Grace Arena Group | Church Management & Discipleship Platform',
