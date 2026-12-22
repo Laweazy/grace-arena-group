@@ -1,0 +1,11 @@
+/node_modules
+/.next
+/out
+/.pnp
+.pnp.js
+.DS_Store
+*.pem
+
+.env*.local
+.env
+.vercel
